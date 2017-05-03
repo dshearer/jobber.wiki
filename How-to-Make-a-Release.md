@@ -3,8 +3,8 @@
 1. Test!
 1. Make a new branch called "rel-<ver>" (e.g., "rel-1.2").
 1. On that branch, in a dedicated commit, bump the version in:
-* jobber/version
-* jobber/packaging/debian_8.5/debian-pkg/changelog
+    * jobber/version
+    * jobber/packaging/debian_8.5/debian-pkg/changelog
 1. Merge the branch to master.
 1. On Github, make a release (make a tag based on the branch).
 1. Announce the release on the mailing list.
@@ -15,8 +15,8 @@
 1. Make the changes on the appropriate branch (e.g., "maint-1.0").
 1. Test!
 1. On that branch, in a dedicated commit, bump the version in:
-* jobber/version
-* jobber/packaging/debian_8.5/debian-pkg/changelog
+    * jobber/version
+    * jobber/packaging/debian_8.5/debian-pkg/changelog
 1. Merge the branch to master.
 1. On Github, make a release (make a tag based on the branch).
 1. Announce the release on the mailing list.
