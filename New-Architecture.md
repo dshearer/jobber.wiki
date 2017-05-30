@@ -2,7 +2,7 @@
 * jobber: 
     * client program
     * runs with caller's privileges
-* jobberd:
+* jobberrunner:
     * per-user daemon that runs jobs
     * runs as a certain user
 * jobbermaster: 
