@@ -11,6 +11,6 @@
 
 # Communication
 
-When jobberrunner runs for user U, it creates a Unix socket file named "<uid>.sock", owned by U, with perms 0600.  When the jobber program needs info from jobberrunner, it must use this socket to talk to it.
+When jobberrunner runs for user U, it creates a Unix socket file at /var/jobber/{uid}/sock, owned by U, with perms 0600.  When the jobber program needs info from jobberrunner, it must use this socket to talk to it.
 
 For commands that take the "-a" option (which applies them to all users), the jobber program tries to send the appropriate message to every jobberrunner process, succeeding or not depending on the calling user and the permissions of the various sockets.
