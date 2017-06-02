@@ -6,7 +6,7 @@
     * per-user daemon that runs jobs
     * runs as a certain user
 * jobbermaster: 
-    * daemon that "owns" the jobberd process
+    * daemon that "owns" the jobberrunner processes
     * runs as root
 
 # Communication
