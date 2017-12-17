@@ -1,0 +1,3 @@
+- http://web.mit.edu/Saltzer/www/publications/protection/
+- https://www.dwheeler.com/secure-programs/
+- http://cwe.mitre.org/top25/
