@@ -21,7 +21,7 @@ When ready to merge, push the feature branch to Github and then make a pull requ
 
 ## Unit Tests
 
-Unit tests are run during the smoke test and during any platform test.  To run them locally, from the root of the repo do 'make check'.
+Unit tests are run during the smoke test and during any platform test.  To run them locally, from the root of the repo do `make check`.
 
 The unit tests are traditional [Go unit tests](https://golang.org/pkg/testing/), with the addition of the library [testify](https://github.com/stretchr/testify/).
 
@@ -34,7 +34,7 @@ The smoke test is run automatically by Travis CI when a PR is made.  It does the
 1. Install the RPM
 1. Run [the platform test](https://github.com/dshearer/jobber/tree/master/platform_tests)
 
-If you want to run it locally, make sure Docker is running, then do 'make -C smoke_tests'.
+If you want to run it locally, make sure Docker is running, then do `make -C smoke_tests`.
 
 ## System Tests
 
@@ -48,4 +48,4 @@ The package-creation scripts are in respective directories in [packaging](https:
 
 Testing Jobber's behavior is done by [the platform test](https://github.com/dshearer/jobber/tree/master/platform_tests), which uses [Robot Framework](http://robotframework.org/).
 
-To run a system test locally, make sure VirtualBox and Vagrant are installed, and then do 'make -C packaging/<os> test-vm' --- e.g., 'make -C packaging/centos_6 test-vm'.
+To run a system test locally, make sure VirtualBox and Vagrant are installed, and then do `make -C packaging/<os> test-vm` --- e.g., `make -C packaging/centos_6 test-vm`.
