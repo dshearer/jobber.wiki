@@ -1,7 +1,7 @@
 # Tools
 
 For compiling and running unit tests:
-1. Go >= 1.5
+1. Go >= 1.7
 1. make
 
 For running smoke test:
