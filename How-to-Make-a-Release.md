@@ -6,7 +6,7 @@
 1. The version name must take the form "\<major\>.\<minor\>.0-pr.\<nbr\>".
 1. On that branch, in a dedicated commit, bump the version in:
     * jobber/version
-    * jobber/packaging/debian_8.5/debian-pkg/changelog
+    * jobber/packaging/debian_9/debian-pkg/changelog
     * jobber/packaging/ubuntu_16/debian-pkg/changelog
 1. On Github, make a release (make a tag based on the branch).
 1. Announce the release on the mailing list.
@@ -16,7 +16,7 @@
 NOTE: Before a major release, a preview release must be made.
 1. On branch "maint-\<ver\>", bump the version in:
     * jobber/version
-    * jobber/packaging/debian_8.5/debian-pkg/changelog
+    * jobber/packaging/debian_9/debian-pkg/changelog
     * jobber/packaging/ubuntu_16/debian-pkg/changelog
 1. On Github, make a release (make a tag based on the branch).
 1. Announce the release on the mailing list.
@@ -27,7 +27,7 @@ NOTE: Before a major release, a preview release must be made.
 1. Test!
 1. On that branch, in a dedicated commit, bump the version in:
     * jobber/version
-    * jobber/packaging/debian_8.5/debian-pkg/changelog
+    * jobber/packaging/debian_9/debian-pkg/changelog
     * jobber/packaging/ubuntu_16/debian-pkg/changelog
 1. Merge the branch to master.
 1. On Github, make a release (make a tag based on the branch).
