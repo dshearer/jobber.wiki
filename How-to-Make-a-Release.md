@@ -8,7 +8,6 @@
     * jobber/packaging/debian_8.5/debian-pkg/changelog
 1. On Github, make a release (make a tag based on the branch).
 1. Announce the release on the mailing list.
-1. Update the version # and the release date on the homepage.
 1. If changes are to be made for the final release, make them in the branch.
 
 ## Major Release
