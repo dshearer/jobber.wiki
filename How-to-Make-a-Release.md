@@ -2,6 +2,7 @@
 1. Make the changes on master (and make sure there are no changes in master that you don't want in the release).
 1. Test!
 1. Make a new branch called "maint-\<ver\>" (e.g., "maint-1.2").
+1. In project settings page, mark the branch as protected.
 1. The version name must take the form "\<major\>.\<minor\>.0-pr.\<nbr\>".
 1. On that branch, in a dedicated commit, bump the version in:
     * jobber/version
