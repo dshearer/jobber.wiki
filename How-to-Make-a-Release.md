@@ -23,7 +23,9 @@ NOTE: Before a major release, a preview release must be made.
     * jobber/packaging/ubuntu_16/debian-pkg/changelog
 1. Commit the change and push the branch.
 1. Make a PR and then merge the branch into "maint-\<ver\>".
-1. On the Mac, pull from "maint-\<ver\>" and then build the packages.
+1. On the Mac, pull from "maint-\<ver\>"
+1. Run all platform tests
+1. Build packages
 1. On Github, make a release (make a tag based on the branch).
 1. Announce the release on the mailing list.
 1. Merge the branch to master.
