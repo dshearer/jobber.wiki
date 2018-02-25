@@ -29,3 +29,12 @@ NOTE: Before a major release, a preview release must be made.
 1. On Github, make a release (make a tag based on the branch).
 1. Announce the release on the mailing list.
 1. Merge the branch to master.
+
+# Making a New Docker Image
+NOTE: Docker image definitions are kept in https://github.com/dshearer/jobber-docker
+1. Check out jobber-docker at the branch corresponding to the Jobber \<maj\>.\<min\> version
+1. In alpine3.7/Dockerfile, set the variable "JOBBER_VER" to "v\<maj\>.\<min\>.\<patch\>"
+1. In alpine3.7/Dockerfile, update the variable "SRC_HASH" with the SHA-256 hash of the Jobber Alpine package
+1. Try building the image locally
+1. Commit the changes and push to GitHub
+1. Make a tag called "v\<maj\>.\<min\>.\<patch\>"
