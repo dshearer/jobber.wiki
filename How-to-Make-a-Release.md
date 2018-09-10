@@ -19,8 +19,6 @@ NOTE: Before a major release, a preview release must be made.
 1. On that branch, bump the version in:
     * jobber/version
     * jobber/packaging/debian_9/debian-pkg/changelog
-    * jobber/packaging/ubuntu_14/debian-pkg/changelog
-    * jobber/packaging/ubuntu_16/debian-pkg/changelog
 1. Commit the change and push the branch.
 1. Make a PR and then merge the branch into "maint-\<ver\>".
 1. On the Mac, pull from "maint-\<ver\>"
