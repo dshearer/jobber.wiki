@@ -31,10 +31,9 @@ NOTE: Before a major release, a preview release must be made.
 # Making a New Docker Image
 NOTE: Docker image definitions are kept in https://github.com/dshearer/jobber-docker
 1. Check out jobber-docker at the branch corresponding to the Jobber \<maj\>.\<min\> version
-1. In alpine3.7/Dockerfile, set the variable "JOBBER_VER" to "v\<maj\>.\<min\>.\<patch\>"
-1. In alpine3.7/Dockerfile, update the variable "SRC_HASH" with the SHA-256 hash of the file at hxxps://api.github.com/repos/dshearer/jobber/tarball/v\<maj\>.\<min\>.\<patch\>
-1. Do `cd alpine3.7 && docker build -t .` to make sure the image builds
+1. Replace alpine3.7/jobber.apk with the latest Alpine package
+1. Do `cd alpine3.7 && docker build .` to make sure the image builds
 1. Commit the changes and push to GitHub
-1. Make a tag called "v\<maj\>.\<min\>.\<patch\>"
+1. Make a git tag called "v\<maj\>.\<min\>.\<patch\>"
 1. Do `cd alpine3.7 && docker build -t dshearer/jobber:<maj>.<min>.<patch>-alpine3.7 .`
 1. Do `docker push dshearer/jobber:<maj>.<min>.<patch>-alpine3.7`
