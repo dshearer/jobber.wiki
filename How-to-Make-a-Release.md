@@ -4,13 +4,18 @@
 1. Make a new branch called "maint-\<ver\>" (e.g., "maint-1.2").
 1. In project settings page, mark the branch as protected.
 1. The version name must take the form "\<major\>.\<minor\>.0-pr.\<nbr\>".
-1. On that branch, in a dedicated commit, bump the version in:
+1. From branch "maint-\<ver\>", make a branch called "bump-ver" or something.
+1. On that branch, bump the version in:
     * jobber/version
     * jobber/packaging/debian_9/debian-pkg/changelog
-    * jobber/packaging/ubuntu_14/debian-pkg/changelog
-    * jobber/packaging/ubuntu_16/debian-pkg/changelog
+1. Commit the change and push the branch.
+1. Make a PR and then merge the branch into "maint-\<ver\>".
+1. On the Mac, pull from "maint-\<ver\>"
+1. Run all platform tests
+1. Build packages
 1. On Github, make a release (make a tag based on the branch).
 1. Announce the release on the mailing list.
+1. Merge the branch to master.
 1. If changes are to be made for the final release, make them in the branch.
 
 ## Major/Minor Release
