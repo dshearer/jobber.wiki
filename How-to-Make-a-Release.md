@@ -12,11 +12,11 @@
     * jobber/version
     * jobber/packaging/debian_9/debian-pkg/changelog
 1. Commit the change and push the branch.
+1. Wait for the CirclCI build to pass
 1. Make a PR and then merge the branch into "maint-\<ver\>".
-1. On the Mac, pull from "maint-\<ver\>"
-1. Run all platform tests
-1. Build packages
-1. On Github, make a release (make a tag based on the branch).
+1. Wait for the CirclCI build to pass
+1. Download the packages from CircleCI
+1. On Github, make a release (make a tag based on the branch) and attach the packages to it
 1. Announce the release on the mailing list.
 1. Merge the branch to master.
 1. If changes are to be made for the final release, make them in the branch.
@@ -28,11 +28,11 @@ NOTE: Before a major release, a preview release must be made.
     * jobber/version
     * jobber/packaging/debian_9/debian-pkg/changelog
 1. Commit the change and push the branch.
+1. Wait for the CirclCI build to pass
 1. Make a PR and then merge the branch into "maint-\<ver\>".
-1. On the Mac, pull from "maint-\<ver\>"
-1. Run all platform tests
-1. Build packages
-1. On Github, make a release (make a tag based on the branch).
+1. Wait for the CirclCI build to pass
+1. Download the packages from CircleCI
+1. On Github, make a release (make a tag based on the branch) and attach the packages to it
 1. Announce the release on the mailing list.
 1. Merge the branch to master.
 
