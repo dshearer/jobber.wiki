@@ -1,3 +1,6 @@
+## Packaging Notes
+- Packages built on Debian 9 work on Ubuntu 16+
+
 ## Preview Release
 1. Make the changes on master (and make sure there are no changes in master that you don't want in the release).
 1. Test!
