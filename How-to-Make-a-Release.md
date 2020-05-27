@@ -17,9 +17,11 @@ Suppose we are making patch P on version X.Y.
 # Making a New Docker Image
 NOTE: Docker image definitions are kept in https://github.com/dshearer/jobber-docker
 1. Check out jobber-docker at the branch corresponding to the Jobber \<maj\>.\<min\> version
-1. Replace alpine3.10/jobber.apk with the latest Alpine package
-1. Do `cd alpine3.10 && docker build .` to make sure the image builds
+1. Edit alpine3.11/Dockerfile:
+    * Change `JOBBER_VERSION`
+    * Change `JOBBER_SHA256`
+1. Do `cd alpine3.11 && docker build .` to make sure the image builds
 1. Commit the changes and push to GitHub
 1. Make a git tag called "v\<maj\>.\<min\>.\<patch\>"
-1. Do `cd alpine3.7 && docker build -t dshearer/jobber:<maj>.<min>.<patch>-alpine3.10 .`
-1. Do `docker push dshearer/jobber:<maj>.<min>.<patch>-alpine3.10`
+1. Do `cd alpine3.11 && docker build -t dshearer/jobber:<maj>.<min>.<patch>-alpine3.11 .`
+1. Do `docker push dshearer/jobber:<maj>.<min>.<patch>-alpine3.11`
