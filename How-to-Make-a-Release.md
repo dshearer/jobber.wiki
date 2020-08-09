@@ -15,6 +15,8 @@ Suppose we are making patch P on version X.Y.
 1. Announce the release on the mailing list
 
 # Making a New Docker Image
+
+## Update image definition
 NOTE: Docker image definitions are kept in https://github.com/dshearer/jobber-docker
 1. Check out jobber-docker at the branch corresponding to the Jobber \<maj\>.\<min\> version
 1. Change `JOBBER_VERSION` in alpine3.11/Dockerfile
@@ -25,3 +27,11 @@ NOTE: Docker image definitions are kept in https://github.com/dshearer/jobber-do
 1. Make a git tag called "v\<maj\>.\<min\>.\<patch\>"
 1. Do `cd alpine3.11 && docker build -t dshearer/jobber:<maj>.<min>.<patch>-alpine3.11 .`
 1. Do `docker push dshearer/jobber:<maj>.<min>.<patch>-alpine3.11`
+
+## Update official image repo
+1. In fork of `official-images`, do `git pull upstream master && git push`
+1. Do `git checkout -b bump-jobber-version`
+1. Update tags and commit in `library/jobber`
+1. Commit changes with message "jobber: Update from X to Y"
+1. Do `git push --set-upstream origin bump-jobber-version`
+1. Open PR to merge new branch into upstream repo
