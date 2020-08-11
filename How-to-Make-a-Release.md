@@ -35,3 +35,18 @@ NOTE: Docker image definitions are kept in https://github.com/dshearer/jobber-do
 1. Commit changes with message "jobber: Update from X to Y"
 1. Do `git push --set-upstream origin bump-jobber-version`
 1. Open PR to merge new branch into upstream repo
+
+# Updating Homebrew
+
+1. `brew update`
+1. `cd $(brew --repo homebrew/core)`
+1. `git checkout -b update-jobber origin/master`
+1. `brew uninstall --force jobber`
+1. `cd /usr/local/Homebrew`
+1. `brew edit jobber`, and change `url` value to point to new version
+1. `brew install --verbose --debug foo`. It will fail, but it will output the checksum of the new version.
+1. `brew edit jobber`, and update `sha256sum` value
+1. `brew install --verbose --debug foo` to test
+1. `git add Formula/jobber.rb`
+1. `git commit`, with first line of message as "jobber <VERSION>"
+1. `git push jobber-fork update-jobber`
