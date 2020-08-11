@@ -38,11 +38,14 @@ NOTE: Docker image definitions are kept in https://github.com/dshearer/jobber-do
 
 # Updating Homebrew
 
+(Homebrew people might update the version themselves...)
+
 1. `brew update`
 1. `cd $(brew --repo homebrew/core)`
+1. `git checkout master`
+1. `git pull origin master`
 1. `git checkout -b update-jobber origin/master`
 1. `brew uninstall --force jobber`
-1. `cd /usr/local/Homebrew`
 1. `brew edit jobber`, and change `url` value to point to new version
 1. `brew install --verbose --debug foo`. It will fail, but it will output the checksum of the new version.
 1. `brew edit jobber`, and update `sha256sum` value
